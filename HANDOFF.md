@@ -10,9 +10,8 @@ plugin-focused checkpoint committed to GitHub.
 ## Goal:
 
 Download ebooks from z-lib.gd without logging in or owning a premium
-account, by recording download clicks locally and making the site's
-IP-based daily-limit gate visible instead of leaving it entirely to
-your browser session on the site.
+account, by recording download clicks locally and bypassing the site's
+IP-based daily-limit.
 
 ## Path:
 

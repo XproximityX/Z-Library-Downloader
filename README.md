@@ -2,9 +2,8 @@
 
 Tools for discovering and downloading ebooks from
 [z-lib.gd](https://z-lib.gd), without needing to log in or own a
-premium account. The goal is to record download activity locally in
-the browser and make the site's daily-limit gate visible, instead of
-leaving it entirely to your browser session on the site.
+premium account. The goal is to record download clicks locally in
+the browser and bypass the site's IP-based daily-limit.
 
 ## Repository layout
 
