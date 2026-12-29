@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Z-Library Downloader",
+  "version": "0.1.0",
+  "description": "Records download clicks and conversion activity on z-lib.gd locally, in your browser. No account or premium plan required.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Z-Library Downloader",
+    "default_icon": {
+      "16": "icons/icon.svg",
+      "32": "icons/icon.svg",
+      "48": "icons/icon.svg",
+      "128": "icons/icon.svg"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.z-lib.gd/*", "https://z-lib.gd/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.z-lib.gd/*", "https://z-lib.gd/*"],
+  "icons": {
+    "16": "icons/icon.svg",
+    "32": "icons/icon.svg",
+    "48": "icons/icon.svg",
+    "128": "icons/icon.svg"
+  }
+}

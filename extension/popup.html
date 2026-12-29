@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Z-Library Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="popup__header">
+      <h1>Z-Library Downloader</h1>
+      <p class="popup__tagline">Your downloads, recorded locally.</p>
+    </header>
+
+    <section aria-labelledby="recent-heading">
+      <div class="section-heading">
+        <h2 id="recent-heading">Recent downloads</h2>
+        <button id="clear-downloads" type="button">Clear</button>
+      </div>
+      <p id="downloads-empty" class="empty-state">
+        No downloads recorded yet. Click a download button on z-lib.gd
+        and it will appear here.
+      </p>
+      <ul id="downloads-list" class="download-list"></ul>
+    </section>
+
+    <footer class="popup__footer">
+      <a href="http://127.0.0.1:8000" target="_blank" rel="noopener">Open Premium UI</a>
+      <a href="https://z-lib.gd" target="_blank" rel="noopener">Visit Z-Library</a>
+    </footer>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
